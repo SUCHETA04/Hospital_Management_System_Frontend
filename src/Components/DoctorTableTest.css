@@ -1,0 +1,98 @@
+/* Table Container */
+table {
+  width: 90%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+  background: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Table Header */
+thead {
+  background: #4a90e2;
+  color: white;
+  font-size: 16px;
+  text-align: left;
+}
+
+thead th {
+  padding: 12px 15px;
+}
+
+/* Table Rows */
+tbody tr {
+  border-bottom: 1px solid #f0f0f0;
+  transition: background 0.3s ease;
+}
+
+tbody tr:hover {
+  background: #f9f9f9;
+}
+
+/* Table Cells */
+td {
+  padding: 12px 15px;
+  font-size: 14px;
+  color: #333;
+}
+
+/* Input Fields */
+input[type="text"],
+input[type="email"] {
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 95%;
+  font-size: 14px;
+}
+
+/* Buttons */
+button {
+  margin: 0 5px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background 0.3s ease;
+}
+
+/* Action Buttons */
+button:hover {
+  opacity: 0.9;
+}
+
+button:nth-child(1) {
+  background: #4a90e2;
+  color: white;
+}
+
+button:nth-child(2) {
+  background: #e94e77;
+  color: white;
+}
+
+button:nth-child(3) {
+  background: #50c878;
+  color: white;
+}
+
+button:nth-child(4) {
+  background: #999;
+  color: white;
+}
+
+table tbody td {
+  color: white;  /* Make table body text white */
+}
+
+/* Highlight row on hover */
+table tbody tr:hover {
+  background-color: rgb(255, 208, 0); /* Red highlight with transparency */
+  cursor: pointer;
+  transition: background-color 0.3s ease; /* Smooth fade */
+}
