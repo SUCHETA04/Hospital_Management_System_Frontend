@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import axios from "axios";
 import { useNavigate } from "react-router-dom";
 
-function Login() {
+function Login({setIsLoggedIn}) {
   const [formData, setFormData] = useState({ email: "", password: "" });
   const [message, setMessage] = useState("");
   const navigate = useNavigate();
@@ -32,6 +32,7 @@ function Login() {
       const res = await axios.post("http://localhost:8084/api/auth/login", formData);
       if (res.data === "Login successful!") {
         setMessage("Login successful!");
+        setIsLoggedIn(true);
         navigate("/dashboard"); // ✅ redirect after login
       } else {
         setMessage(res.data.message || "Invalid credentials");
