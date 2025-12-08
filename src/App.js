@@ -22,7 +22,7 @@ function App() {
         <Routes>
           <Route path="/login" element={<Login setIsLoggedIn={setIsLoggedIn} />} />
           <Route path="/register" element={<Register />} />
-          <Route path="/dashboard" element={<DashBoard />} />
+          <Route path="/dashboard/*" element={<DashBoard />} />
         </Routes>
        
       
